@@ -1,0 +1,47 @@
+{
+    "version": "1.15.25",
+    "description": "Blazing Fast cpp / rust / emscripten drop in replacement for sccache and ccache.",
+    "homepage": "https://github.com/forge-ci/zccache",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/forge-ci/zccache/releases/download/1.15.25/zccache-v1.15.25-x86_64-pc-windows-msvc.zip",
+            "hash": "723259c0caa98de6b46bb440dd65d1a2854929ccac010ee4fb030f6af499426b"
+        },
+        "arm64": {
+            "url": "https://github.com/forge-ci/zccache/releases/download/1.15.25/zccache-v1.15.25-aarch64-pc-windows-msvc.zip",
+            "hash": "94947a608ab72f998b23f0b716a23d7067a1709733e2ac7492577173213daaef"
+        }
+    },
+    // "installer": {
+    //     "script": [
+    //         "[Environment]::SetEnvironmentVariable('KACHE_CONFIG', \"$persist_dir\\.config\\config.toml\", 'Process')",
+    //         "[Environment]::SetEnvironmentVariable('KACHE_CACHE_DIR', \"$persist_dir\\cache\", 'Process')"
+    //     ]
+    // },
+    // "env_set": {
+    //     "KACHE_CONFIG": "$persist_dir\\.config\\config.toml"
+    // },
+    // "env_add_path": "\\",
+    // "persist": [
+    //     ".config"
+    // ],
+    "bin": "zccache.exe",
+    "checkver": {
+        "url": "https://github.com/forge-ci/zccache/releases.atom",
+        "regex": "Repository/\\d+/v(.+?)<"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/forge-ci/zccache/releases/download/$version/zccache-v$version-x86_64-pc-windows-msvc.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/forge-ci/zccache/releases/download/$version/zccache-v$version-aarch64-pc-windows-msvc.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
