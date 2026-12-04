@@ -20,7 +20,7 @@
             "hash": "7a101ecbe6ef875e0957ee26444d91e18af2e19ec7364702a1cd50cbd3773850"
         }
     },
-    "extract_dir":"soldr-v0.9.65-x86_64-pc-windows-msvc",
+    // "extract_dir":"soldr-v0.9.65-x86_64-pc-windows-msvc",
     "bin": ["soldr.exe","soldr-daemon.exe","crgx.exe","cargo-chef.exe"],
     "checkver": {
         "url": "https://github.com/forge-ci/soldr/releases.atom",
