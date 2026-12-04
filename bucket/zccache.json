@@ -15,7 +15,7 @@
     },
     "installer": {
         "script": [
-            "Expand-7zipArchive -Path \"$dir\\zccache-v$version-x86_64-pc-windows-msvc.zip\" -DestinationPath \"$dir\" -Removal"
+            "Expand-7zipArchive -Path \"$dir\" -DestinationPath \"$dir\" -Removal"
         ]
     },
     // "env_set": {
