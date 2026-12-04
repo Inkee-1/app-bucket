@@ -13,7 +13,7 @@
             "hash": "94947a608ab72f998b23f0b716a23d7067a1709733e2ac7492577173213daaef"
         }
     },
-    "extract_dir":"zccache-v1.15.25-x86_64-pc-windows-msvc",
+    "extract_dir":"zccache-v$version-x86_64-pc-windows-msvc",
     "bin": "zccache.exe",
     "checkver": {
         "url": "https://github.com/forge-ci/zccache/releases.atom",
