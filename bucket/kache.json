@@ -20,13 +20,11 @@
         ]
     },
     "env_set": {
-        "KACHE_CONFIG": "$persist_dir\\.config\\config.toml",
-        "KACHE_CACHE_DIR": "$persist_dir\\cache"
+        "KACHE_CONFIG": "$persist_dir\\.config\\config.toml"
     },
     "env_add_path": "\\",
     "persist": [
-        ".config",
-        "cache"
+        ".config"
     ],
     "bin": "kache.exe",
     "checkver": {
