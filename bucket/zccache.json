@@ -13,18 +13,7 @@
             "hash": "94947a608ab72f998b23f0b716a23d7067a1709733e2ac7492577173213daaef"
         }
     },
-    "installer": {
-        "script": [
-            "Expand-7zipArchive -Path \"$dir\" -DestinationPath \"$dir\" -Removal"
-        ]
-    },
-    // "env_set": {
-    //     "KACHE_CONFIG": "$persist_dir\\.config\\config.toml"
-    // },
-    // "env_add_path": "\\",
-    // "persist": [
-    //     ".config"
-    // ],
+    "extract_dir":"zccache-v1.15.25-x86_64-pc-windows-msvc",
     "bin": "zccache.exe",
     "checkver": {
         "url": "https://github.com/forge-ci/zccache/releases.atom",
