@@ -6,21 +6,13 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/forge-ci/soldr/releases/download/v0.9.65/soldr-v0.9.65-x86_64-pc-windows-msvc.tar.zst",
-            "hash": "78cbe562c0672ee996ac0a2cc8a6b7472ac95b719166a753cc84a115c5129237",
-            "pre_install": [
-                    "$zst = \"$download_dir\\soldr-v0.9.65-x86_64-pc-windows-msvc.tar.zst\"",
-                    "$tar = \"$dir\\soldr-v0.9.65-x86_64-pc-windows-msvc.tar\"",
-                    "7z x \"$zst\" -o\"$dir\" -y",
-                    "7z x \"$tar\" -o\"$dir\" -y",
-                    "Remove-Item \"$tar\" -Force"
-                  ]
+            "hash": "78cbe562c0672ee996ac0a2cc8a6b7472ac95b719166a753cc84a115c5129237"
         },
         "arm64": {
             "url": "https://github.com/forge-ci/soldr/releases/download/v0.9.65/soldr-v0.9.65-aarch64-pc-windows-msvc.tar.zst",
             "hash": "7a101ecbe6ef875e0957ee26444d91e18af2e19ec7364702a1cd50cbd3773850"
         }
     },
-    // "extract_dir":"soldr-v0.9.65-x86_64-pc-windows-msvc",
     "bin": ["soldr.exe","soldr-daemon.exe","crgx.exe","cargo-chef.exe"],
     "checkver": {
         "url": "https://github.com/forge-ci/soldr/releases.atom",
