@@ -1,0 +1,37 @@
+{
+    "version": "0.9.65",
+    "description": "Soldr makes Rust Tools appear instantly, caching makes build finish instantly. Powered by crgx and zccache",
+    "homepage": "https://github.com/forge-ci/soldr",
+    "license": "AGPL-3.0|BSD 3-Clause",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/forge-ci/soldr/releases/download/v0.9.65/soldr-v0.9.65-x86_64-pc-windows-msvc.tar.zst",
+            "hash": "78cbe562c0672ee996ac0a2cc8a6b7472ac95b719166a753cc84a115c5129237"
+        },
+        "arm64": {
+            "url": "https://github.com/forge-ci/soldr/releases/download/v0.9.65/soldr-v0.9.65-aarch64-pc-windows-msvc.tar.zst",
+            "hash": "7a101ecbe6ef875e0957ee26444d91e18af2e19ec7364702a1cd50cbd3773850"
+        }
+    },
+    "extract_dir":"soldr-v0.9.65-x86_64-pc-windows-msvc",
+    "bin": ["soldr.exe","soldr-daemon.exe","crgx.exe","cargo-chef.exe"],
+    "checkver": {
+        "url": "https://github.com/forge-ci/soldr/releases.atom",
+        "regex": "Repository/\\d+/v(.+?)<"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/forge-ci/soldr/releases/download/v$version/soldr-v$version-x86_64-pc-windows-msvc.tar.zst",
+                "extract_dir":"soldr-v$version-x86_64-pc-windows-msvc"
+            },
+            "arm64": {
+                "url": "https://github.com/forge-ci/soldr/releases/download/v$version/soldr-vv$version-aarch64-pc-windows-msvc.tar.zst",
+                "extract_dir":"soldr-v$version-aarch64-pc-windows-msvc"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
