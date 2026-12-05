@@ -1,5 +1,5 @@
 {
-    "version": "0.6.4",
+    "version": "0.6.5",
     "description": "🚀An SDK version manager for full-stack engineers",
     "homepage": "https://github.com/borenchan/sdkmate",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/borenchan/sdkmate/releases/download/v0.6.4/sdkm-windows-x86_64.zip",
-            "hash": "dd590853ed4c2e24dc93848dee78c3bc16fa0a17c18314021ef65130e056fad2"
+            "url": "https://github.com/borenchan/sdkmate/releases/download/v0.6.5/sdkm-windows-x86_64.zip",
+            "hash": "55a90297237645deb18fbcc2b8c541cfb6f337c4a79b632d06e56454e6b4b389"
         }
     },
     "bin": ".sdkm/sdkm.exe",
