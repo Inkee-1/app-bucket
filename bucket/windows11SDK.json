@@ -12,7 +12,8 @@
         "args": [
             "/quiet",
             "/norestart",
-            "/installpath \\$dir"
+            "/installpath",
+            "$dir"
 
         ]
     },
