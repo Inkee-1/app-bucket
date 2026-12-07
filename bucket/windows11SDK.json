@@ -11,7 +11,9 @@
     "installer": {
         "args": [
             "/quiet",
-            "/norestart"
+            "/norestart",
+            "/installpath \\$dir"
+
         ]
     },
     "uninstaller": {
