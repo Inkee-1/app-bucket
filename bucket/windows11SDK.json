@@ -13,7 +13,9 @@
             "/quiet",
             "/norestart",
             "/installpath",
-            "$dir"
+            "$dir",
+            "/features",
+            "+"
 
         ]
     },
