@@ -1,13 +1,13 @@
 {
     "##": "WinRust —— 用 Rust 写的 Windows shell 替代：任务栏、文件管理器、NTFS 搜索、任务管理器、磁盘清理。",
-    "version": "0.8.0",
+    "version": "0.8.1",
     "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
     "homepage": "https://github.com/Lemxy/WinRust",
     "license": {
         "identifier": "MIT|Apache-2.0"
     },
-    "url": "https://github.com/Lemxy/WinRust/releases/download/v0.8.0/WinRust.exe",
-    "hash": "48e547dc0cb26ac07b5f00b095a43603a02cfee9a39b6af62d13c5760e311b7d",
+    "url": "https://github.com/Lemxy/WinRust/releases/download/v0.8.1/WinRust.exe",
+    "hash": "7f86c86d815710c50339ea9b109aead21d2244cd3436d179437ed21329edf3e3",
     "bin": [
         [
             "WinRust.exe",
