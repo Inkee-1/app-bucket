@@ -35,8 +35,7 @@
         "scoop update 不会删除用户数据（%LOCALAPPDATA%\\metasequoiaime 里的配置、词库、皮肤、models）；scoop uninstall 会按厂商逻辑清空它。"
     ],
     "checkver": {
-        "github": "https://github.com/metasequoiaime/msime/releases.atom",
-        "regex": "Repository/\\d+/windows-v(.+?)<"
+        "github": "https://github.com/metasequoiaime/msime"
     },
     "autoupdate": {
         "architecture": {
