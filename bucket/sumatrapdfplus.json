@@ -1,5 +1,5 @@
 {
-    "version": "3.7.142",
+    "version": "3.7.143",
     "description": "Windows 下的 PDF / 电子书阅读器，针对中文 EPUB/MOBI、离线查词、主题与 PDF 智能暗黑模式等做了增强。",
     "homepage": "https://github.com/dengxibo/sumatrapdf-plus",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dengxibo/sumatrapdf-plus/releases/download/3.7.142/SumatraPDF-Plus.exe#/SumatraPDFPlus.exe",
-            "hash": "1a7bdf894583f1b4407d5be1de1220c32a3f48eceee5c615d23bcbca919e7b03"
+            "url": "https://github.com/dengxibo/sumatrapdf-plus/releases/download/3.7.143/SumatraPDF-Plus.exe#/SumatraPDFPlus.exe",
+            "hash": "0c9c1ea85801c967df0a84933d8ecdd6d003e297b1de3d82bc47ccefb3ed1ba9"
         }
     },
     "bin": "SumatraPDFPlus.exe",
