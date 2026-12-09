@@ -1,10 +1,10 @@
 {
     "homepage": "https://www.todesk.com/",
     "description": "ToDesk Windows客户端. (Scoop bucket by arch3rpro)",
-    "version": "5.4.1.0",
+    "version": "5.5.0.0",
     "license": "Proprietary",
     "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe",
-    "hash": "5287cf80e9618d8e80ad917195c68de3d0a4454a05f23fad693f06ce9a15d846",
+    "hash": "c4ed70a4c94a3aaa5c7ba820355382af68ad0b6b7b1208a806eca79ef3814a6c",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\ToDesk_Setup.exe\" -DestinationPath \"$dir\" -Removal",
