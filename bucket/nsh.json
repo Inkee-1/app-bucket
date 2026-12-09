@@ -1,13 +1,13 @@
 {
-    "version": "0.8.1",
+    "version": "0.9.0",
     "description": "Native UI from TSX modules: the nsh command line and its prebuilt runtimes",
     "homepage": "https://nsh.dev",
     "license": "Apache-2.0",
     "notes": "Scoop updates nsh from the latest release's manifest: scoop update nsh",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/longbridge/nsh/releases/download/v0.8.1/nsh-windows-x86_64.zip",
-            "hash": "8f9f818b5fa36c576adc910689842fe241c919b59fe4fff51d45caacda79d274"
+            "url": "https://github.com/longbridge/nsh/releases/download/v0.9.0/nsh-windows-x86_64.zip",
+            "hash": "2fded0e8d9634a81e4d9cabba297a7e1a17786664f318eb19851c873e856a8c4"
         }
     },
     "extract_dir": "nsh",
