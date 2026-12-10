@@ -6,14 +6,14 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/forge-ci/zccache/releases/download/1.15.29/zccache-v1.15.29-x86_64-pc-windows-msvc.zip",
-            "hash": "19b7e176d119da61a3589721454bf88b173a537ff7dbd30644fe8231643d9e2f"
+            "hash": "19b7e176d119da61a3589721454bf88b173a537ff7dbd30644fe8231643d9e2f",
+            "extract_dir": "zccache-v1.15.29-x86_64-pc-windows-msvc"
         },
         "arm64": {
             "url": "https://github.com/forge-ci/zccache/releases/download/1.15.29/zccache-v1.15.29-aarch64-pc-windows-msvc.zip",
             "hash": "2afc852c130d5e0ae342175ab5bd18840ea631d4407268f0328bdcb8961264a0"
         }
     },
-    "extract_dir": "zccache-v${version}-x86_64-pc-windows-msvc",
     "bin": "zccache.exe",
     "checkver": {
         "url": "https://api.github.com/repos/forge-ci/zccache/releases",
