@@ -13,7 +13,6 @@
         }
     },
     "bin": "SumatraPDFPlus.exe",
-    "persist":"SumatraPDF-settings.txt",
     "shortcuts": [
         [
             "SumatraPDFPlus.exe",
