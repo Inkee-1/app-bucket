@@ -16,8 +16,9 @@
     "extract_dir":"zccache-v1.15.25-x86_64-pc-windows-msvc",
     "bin": "zccache.exe",
     "checkver": {
-        "url": "https://github.com/forge-ci/zccache/releases.atom",
-        "regex": "Repository/\\d+/v(.+?)<"
+        "url": "https://api.github.com/repos/forge-ci/zccache/releases",
+        "jp": "$[0].tag_name",
+        "regex": "([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
