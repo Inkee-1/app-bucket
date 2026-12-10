@@ -13,6 +13,12 @@
         }
     },
     "bin": "SumatraPDFPlus.exe",
+    "persist":"SumatraPDF-settings.txt",
+    "pre_install":[
+        "if (!(Test-Path \"$dir\\SumatraPDF-settings.txt\")) {",
+        "  New-Item \"$dir\\SumatraPDF-settings.txt\" -ItemType File -Force | Out-Null",
+        "}"
+    ],
     "shortcuts": [
         [
             "SumatraPDFPlus.exe",
