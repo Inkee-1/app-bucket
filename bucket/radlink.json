@@ -28,7 +28,7 @@
     "checkver": {
         "github": "https://api.github.com/repos/EpicGames/raddebugger/releases",
         "jp": "$[0].tag_name",
-        "regex": "v([\\d.]+)-[.*?]"
+        "regex": "v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
