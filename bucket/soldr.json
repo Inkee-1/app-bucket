@@ -15,8 +15,9 @@
     },
     "bin": ["soldr.exe","soldr-daemon.exe","crgx.exe","cargo-chef.exe"],
     "checkver": {
-        "url": "https://github.com/forge-ci/soldr/releases.atom",
-        "regex": "Repository/\\d+/v(.+?)<"
+        "url": "https://api.github.com/repos/forge-ci/soldr/releases",
+        "jp": "$[0].tag_name",
+        "regex": "v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
