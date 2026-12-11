@@ -26,9 +26,8 @@
     ],
     "notes": "可在config.toml文件中启用radlink",
     "checkver": {
-        "github": "https://api.github.com/repos/EpicGames/raddebugger/releases",
-        "jp": "$[0].tag_name",
-        "regex": "v([\\d.]+)"
+        "github": "https://github.com/EpicGames/raddebugger/releases.atom",
+        "regex": "Repository/\\d+/v?([\\d.]+)-alpha"
     },
     "autoupdate": {
         "architecture": {
