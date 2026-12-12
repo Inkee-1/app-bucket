@@ -15,9 +15,7 @@
     },
     "bin": ["soldr.exe","soldr-daemon.exe","crgx.exe","cargo-chef.exe"],
     "checkver": {
-        "url": "https://api.github.com/repos/forge-ci/soldr/releases",
-        "jp": "$[0].tag_name",
-        "regex": "([\\d.]+)"
+        "github": "https://github.com/forge-ci/soldr"
     },
     "autoupdate": {
         "architecture": {
@@ -31,7 +29,7 @@
             }
         },
         "hash": {
-            "url": "$url.sha256"
+            "url": "$baseurl/SHA256SUMS.txt"
         }
     }
 }
