@@ -1,5 +1,5 @@
 {
-    "version": "1.0.46",
+    "version": "1.0.47",
     "description": "轻量、好看的 sing-box / Xray / mihomo 桌面客户端。支持clash订阅导入, 规则分流、系统代理 / TUN，macOS 与 Windows 开箱即用。",
     "homepage": "https://github.com/zn0wii/satelite-proxy",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zn0wii/satelite-proxy/releases/download/v1.0.46/Satelite_1.0.46_x64_portable.zip",
-            "hash": "79285c4ae6120d6c371598b7a538ff66f984028ffebf235e0e9c2b8dc5ce7cfe"
+            "url": "https://github.com/zn0wii/satelite-proxy/releases/download/v1.0.47/Satelite_1.0.47_x64_portable.zip",
+            "hash": "e357dc23e10d4d6a7a489db57b60bb24f115b40c43bfd7c78bc55c0a65cf6a30"
         }
     },
     "bin": [
