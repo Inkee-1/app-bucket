@@ -1,5 +1,5 @@
 {
-    "version": "0.21.4",
+    "version": "0.103.0-3",
     "description": "A fork of Cargo tuned for fast local builds and a bounded disk footprint",
     "homepage": "https://github.com/huacnlee/cargo",
     "license": "MIT|Apache|Third-Party",
