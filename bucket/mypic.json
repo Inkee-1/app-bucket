@@ -1,0 +1,21 @@
+{
+    "version": "1.0.3",
+    "description": "Portable image viewer for Windows 11 x64",
+    "homepage": "https://github.com/hippo-yf/MyPic",
+    "license": "GPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hippo-yf/MyPic/releases/download/1.0.3/MyPic-1.0.3-Windows-x64-Portable.zip",
+            "hash": "af8b2e33033820acfb8d46464dc248c804115135493d889aad9de64fa4b6ffad"
+        }
+    },
+    "bin": "MyPic.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hippo-yf/MyPic/releases/download/$version/MyPic-$version-Windows-x64-Portable.zip"
+            }
+        }
+    }
+}
