@@ -24,7 +24,7 @@
                 "extract_dir":"soldr-v$version-x86_64-pc-windows-msvc"
             },
             "arm64": {
-                "url": "https://github.com/forge-ci/soldr/releases/download/v$version/soldr-vv$version-aarch64-pc-windows-msvc.tar.zst",
+                "url": "https://github.com/forge-ci/soldr/releases/download/v$version/soldr-v$version-aarch64-pc-windows-msvc.tar.zst",
                 "extract_dir":"soldr-v$version-aarch64-pc-windows-msvc"
             }
         },
