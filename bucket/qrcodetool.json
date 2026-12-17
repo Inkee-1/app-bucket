@@ -1,0 +1,21 @@
+{
+    "version": "1.4",
+    "description": "一个二维码生成、识别工具",
+    "homepage": "https://github.com/Null993/QRCodeTool",
+    "license": "free",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Null993/QRCodeTool/releases/download/v1.4/QRCodeTool-v1.4.zip",
+            "hash": "8d0678648e1a8d7a26d3c7bea2def99a0b40f89d3fafd12ca1b36fb171313a39"
+        }
+    },
+    "bin": "QRCodeTool.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Null993/QRCodeTool/releases/download/v$version/QRCodeTool-v$version.zip"
+            }
+        }
+    }
+}
