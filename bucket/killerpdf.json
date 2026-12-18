@@ -10,6 +10,7 @@
             "hash": "a74944fe36c75f7ae85b8273ba2f7fa8d842ee2029e431c3dfd1645adebb4b8d"
         }
     },
+    "bin":["KillerPDF-Portable.exe"],
     "shortcuts": [
         [
             "KillerPDF.exe",
