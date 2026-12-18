@@ -6,8 +6,8 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.11/KillerPDF.exe",
-            "hash": "970ca7f40afe05aaada97f75ff76ea353d0f54c4cfac224785b66630d52705d9"
+            "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v1.9.11/KillerPDF-Portable.exe",
+            "hash": "a74944fe36c75f7ae85b8273ba2f7fa8d842ee2029e431c3dfd1645adebb4b8d"
         }
     },
     "shortcuts": [
@@ -20,7 +20,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v$version/KillerPDF.exe"
+                "url": "https://github.com/SteveTheKiller/KillerPDF/releases/download/v$version/KillerPDF-Portable.exe"
             }
         }
     }
