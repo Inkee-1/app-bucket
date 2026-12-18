@@ -9,7 +9,7 @@
             "hash": "cfec86b585da028b9a83b64be4b55eea5cd9411567398c65b3551c8d40f222d9"
         }
     },
-    "bin": "ZhiXuPDF.exe",
+    "bin": "ZhiXuPDF-Portable/ZhiXuPDF.exe",
     "persist": "Data",
     "checkver": "github",
     "autoupdate": {
