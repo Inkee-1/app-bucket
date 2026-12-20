@@ -3,7 +3,7 @@
     "description": "A multifunctional media converter",
     "license": "freeware",
     "version": "5.22.6",
-    "url": "https://down.pcgeshi.com/FormatFactory_setup.exe",
+    "url": "http://down.pcgeshi.com/FormatFactory_update_setup.exe",
     "installer": {
         "script": "Invoke-ExternalCommand \"$dir\\FormatFactory_setup.exe\" -ArgumentList @('/S', \"/D=$dir\") -RunAs | Out-Null"
     },
@@ -25,6 +25,6 @@
         "regex": "版本：([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://down.pcgeshi.com/FormatFactory_setup.exe"
+        "url": "http://down.pcgeshi.com/FormatFactory_update_setup.exe"
     }
 }
