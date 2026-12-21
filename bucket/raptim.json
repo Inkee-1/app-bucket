@@ -11,6 +11,11 @@
     },
     "bin": "raptim.exe",
     "persist": "raptim.db",
+    "pre_install": [
+        "if (!(Test-Path \"$dir\\raptim.db\")) {",
+        "  New-Item \"$dir\\raptim.db\" -ItemType File -Force | Out-Null",
+        "}"
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
