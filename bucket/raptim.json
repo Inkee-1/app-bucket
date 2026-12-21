@@ -10,10 +10,16 @@
         }
     },
     "bin": "raptim.exe",
-    "persist": "raptim.db",
+    "persist": ["raptim.db","raptim.db-wal","raptim.db-shm"],
     "pre_install": [
         "if (!(Test-Path \"$dir\\raptim.db\")) {",
         "  New-Item \"$dir\\raptim.db\" -ItemType File -Force | Out-Null",
+        "}",
+        "if (!(Test-Path \"$dir\\raptim.db-wal\")) {",
+        "  New-Item \"$dir\\raptim.db-wal\" -ItemType File -Force | Out-Null",
+        "}",
+        "if (!(Test-Path \"$dir\\raptim.db-shm\")) {",
+        "  New-Item \"$dir\\raptim.db-shm\" -ItemType File -Force | Out-Null",
         "}"
     ],
     "checkver": "github",
