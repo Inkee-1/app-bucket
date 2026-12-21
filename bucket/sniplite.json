@@ -6,11 +6,6 @@
     "url": "https://github.com/MrTangLuyao/sniplite/releases/download/v1.7.6/sniplite_1.7.6_portable_with_OCR_x64.exe",
     "hash": "587dd410632887b888723fb9d44d74d85591bb444f5296eebabd070a6a487d92",
     "bin": "sniplite_1.7.6_portable_with_OCR_x64.exe",
-    "shortcuts": [
-        [
-            "sniplite"
-        ]
-    ],
     "pre_install": "New-Item -Path \"$dir\\sniplite.ini\" -ItemType File -Force | Out-Null",
     "post_install": [
         "Get-ChildItem -LiteralPath \"$dir\" -Filter '*.original' -Recurse -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue",
