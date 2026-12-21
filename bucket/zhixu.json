@@ -1,12 +1,12 @@
 {
-    "version": "1.5.4",
+    "version": "1.6.0",
     "description": "纸序 PDF：免费开源的 Windows PDF 工具箱，支持阅读、页面整理、批注、对比、打印、格式转换及可选离线 OCR。本机处理，无需登录。",
     "homepage": "https://github.com/d8349565/pdf-manage",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/d8349565/pdf-manage/releases/download/v1.5.4/ZhiXuPDF-Portable-v1.5.4.zip",
-            "hash": "c1da72f396273dfdd6ab1a01f474125973ae056ff460e5b16d2f18f7e0d3df11"
+            "url": "https://github.com/d8349565/pdf-manage/releases/download/v1.6.0/ZhiXuPDF-Portable-v1.6.0.zip",
+            "hash": "41293b94d72e332f5a5293f4d86ae9a85f657e673f1003fe71d9a5add7add5c3"
         }
     },
     "bin": "ZhiXuPDF-Portable/ZhiXuPDF.exe",
