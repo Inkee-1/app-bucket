@@ -1,12 +1,12 @@
 {
-    "version": "0.3.3",
+    "version": "0.3.5",
     "description": "轻量级 Windows 本地快速启动器 —— Rust + CPUI 0.4 + SQLite WAL",
     "homepage": "https://github.com/KHWLGH/Raptim",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KHWLGH/Raptim/releases/download/v0.3.3/Raptim-0.3.3-windows-x64.zip",
-            "hash": "1c2c95abf299803898e9e24f1145f7bd206af097e6765d100f9b9796102dbe90"
+            "url": "https://github.com/KHWLGH/Raptim/releases/download/v0.3.5/Raptim-0.3.5-windows-x64.zip",
+            "hash": "88c9956cdb01931def1c4b804b333d79bd0ec19544c3e641711f2f2e70939a7e"
         }
     },
     "bin": "raptim.exe",
