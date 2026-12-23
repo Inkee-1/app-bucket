@@ -1,30 +1,35 @@
 {
-    "version": "0.3.3",
+    "version": "0.3.4",
     "description": "Modern container runtime that runs Docker containers on Windows via WSL 2, compatible with the docker CLI, Compose, buildx and the Docker Engine API.",
     "homepage": "https://runkiri.com",
     "license": "Apache-2.0",
     "notes": [
         "Requires Windows 10/11 with WSL 2. Open Kiri after installing to run its first-run setup: it installs the engine, configures the Docker context, and adds the bundled CLI to your user PATH. It may ask for administrator approval to enable WSL or configure DNS.",
-        "Scoop extracts the MSI instead of running its installer actions, so no MSI registry entry is created; Kiri\u0027s first-run setup copies its bundle to %LOCALAPPDATA%\\Kiri.",
-        "Kiri ships a built-in updater. Disable automatic updates in Kiri\u0027s Settings and use \u0027scoop update kiri\u0027 to keep the Scoop-managed version current.",
-        "Uninstall runs Kiri\u0027s cleanup script to remove its WSL distro, Docker context and PATH entries. Removing the *.kiri.local DNS rule may still need administrator approval; if it remains, run the command printed by the script in an elevated PowerShell.",
-        "The kiri CLI talks to the local Kiri GUI, so keep Kiri running before using \u0027kiri run\u0027, \u0027kiri ps\u0027, etc."
+        "Scoop extracts the MSI instead of running its installer actions, so no MSI registry entry is created; Kiri's first-run setup copies its bundle to %LOCALAPPDATA%\\Kiri.",
+        "Kiri ships a built-in updater. Disable automatic updates in Kiri's Settings and use 'scoop update kiri' to keep the Scoop-managed version current.",
+        "Uninstall runs Kiri's cleanup script to remove its WSL distro, Docker context and PATH entries. Removing the *.kiri.local DNS rule may still need administrator approval; if it remains, run the command printed by the script in an elevated PowerShell.",
+        "The kiri CLI talks to the local Kiri GUI, so keep Kiri running before using 'kiri run', 'kiri ps', etc."
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.3/Kiri-0.3.3-x86_64.msi",
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-x86_64.msi",
             "extract_dir": "LocalApp\\Kiri",
-            "hash": "c7efec1af862a8ee88981ed194a04197c563f36a2a1bace2fb83a4ee4a2acc9a"
+            "hash": "f3ff27bc7667d9af78608cc57e031ab2638907c8bbd88d8fadcd54f0de85eb79"
         },
         "arm64": {
-            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.3/Kiri-0.3.3-arm64.msi",
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.4/Kiri-0.3.4-arm64.msi",
             "extract_dir": "LocalApp\\Kiri",
-            "hash": "d9d8e03194f10f3a81fb4735222ba136c88f3ebc5359313252ccab4a75f267dd"
+            "hash": "c6a18bad7094bfbf2d432d6e6db44f2bf209e5a313d631800e0a0abb4f7f10f2"
         }
     },
     "bin": "bin\\kiri.exe",
-    "shortcuts": [["kiri-win.exe", "Kiri"]],
-    "pre_uninstall": "if ($cmd -eq \u0027uninstall\u0027) { \u0026 \"$dir\\kiri.ps1\" -Uninstall -IfSetUp }",
+    "shortcuts": [
+        [
+            "kiri-win.exe",
+            "Kiri"
+        ]
+    ],
+    "pre_uninstall": "if ($cmd -eq 'uninstall') { & \"$dir\\kiri.ps1\" -Uninstall -IfSetUp }",
     "checkver": {
         "url": "https://api.github.com/repos/libracoder/kiri/releases/latest",
         "regex": "\"tag_name\"\\s*:\\s*\"v([\\d.]+)\""
