@@ -1,5 +1,5 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
     "homepage": "https://msime.app/",
     "license": "GPL-3.0-only",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/metasequoiaime/msime/releases/download/windows-v0.8.0/MetasequoiaIME-Full_Setup_v0.8.0.exe",
-            "hash": "87d660e6b42e7a727cb1efeff1a7799931cd050939aa275ae64aee1c0c60c18e"
+            "url": "https://github.com/metasequoiaime/msime/releases/download/windows-v0.9.0/MetasequoiaIME-Full_Setup_v0.9.0.exe",
+            "hash": "dfb3f68d8e1c737d7ec6220e7cbf8bc2d226b3d963100d7054cf73a1d3187d44"
         }
     },
     "installer": {
