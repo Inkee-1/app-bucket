@@ -1,12 +1,12 @@
 {
-    "version": "0.103.0-5",
+    "version": "0.103.0-6",
     "description": "A fork of Cargo tuned for fast local builds and a bounded disk footprint",
     "homepage": "https://github.com/huacnlee/cargo",
     "license": "MIT|Apache|Third-Party",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/huacnlee/cargo/releases/download/v0.103.0-5/cargo-0.103.0-5-x86_64-pc-windows-msvc.zip",
-            "hash": "dd65d7ee5bd88419b8b734da3c17ba27867b012e033bb479c37989edec83934b"
+            "url": "https://github.com/huacnlee/cargo/releases/download/v0.103.0-6/cargo-0.103.0-6-x86_64-pc-windows-msvc.zip",
+            "hash": "e96d8cd6e8a645958285b177d366fc4d23904552387fa59f13eb9e7da36509fd"
         }
     },
     "bin": "cargo.exe",
