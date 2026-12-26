@@ -12,22 +12,22 @@
       "hash": "77c23dfee32d87f90a5a792d6d00c8c577fe62467c396c12158ea499c4dfac44"
     }
   },
-  // "installer": {
-  //   "script": [
-  //     "# handle runtime cache",
-  //     "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name spc) scripts/AppsUtils.psm1)",
-  //     "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:USERPROFILE\\.yunx-desktop\"",
-  //     "Remove-Module -Name AppsUtils"
-  //   ]
-  // },
-  // "uninstaller": {
-  //   "script": [
-  //     "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name spc) scripts/AppsUtils.psm1)",
-  //     "Dismount-ExternalRuntimeData -Target \"$env:USERPROFILE\\.yunx-desktop\"",
-  //     "Remove-Module -Name AppsUtils"
-  //   ]
-  // },
-  "bin": "YunX-Desktop.exe",
+  "installer": {
+    "script": [
+      "# handle runtime cache",
+      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name spc) scripts/AppsUtils.psm1)",
+      "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:USERPROFILE\\.yunx-desktop\"",
+      "Remove-Module -Name AppsUtils"
+    ]
+  },
+  "uninstaller": {
+    "script": [
+      "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name spc) scripts/AppsUtils.psm1)",
+      "Dismount-ExternalRuntimeData -Target \"$env:USERPROFILE\\.yunx-desktop\"",
+      "Remove-Module -Name AppsUtils"
+    ]
+  },
+  // "bin": "YunX-Desktop.exe",
   "shortcuts": [
     [
       "YunX-Desktop.exe",
