@@ -27,7 +27,7 @@
       "Remove-Module -Name AppsUtils"
     ]
   },
-  "bin": "YunX-Desktop.exe",
+  "bin": "YunX-Desktop\\YunX-Desktop.exe",
   "shortcuts": [
     [
       "YunX-Desktop.exe",
