@@ -28,12 +28,12 @@
     ]
   },
   "bin": "YunX-Desktop\\YunX-Desktop.exe",
-  "shortcuts": [
-    [
-      "YunX-Desktop.exe",
-      "YunX-Desktop"
-    ]
-  ],
+  // "shortcuts": [
+  //   [
+  //     "YunX-Desktop.exe",
+  //     "YunX-Desktop"
+  //   ]
+  // ],
   "checkver": {
     "github": "https://api.github.com/repos/tidain/YunX-Desktop/releases",
     "jp": "$[0].tag_name",
