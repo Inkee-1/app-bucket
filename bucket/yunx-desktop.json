@@ -34,11 +34,7 @@
       "YunX-Desktop"
     ]
   ],
-  "checkver": {
-    "github": "https://api.github.com/repos/tidain/YunX-Desktop/releases",
-    "jp": "$[0].tag_name",
-    "regex": "v([\\d.]+)"
-  },
+  "checkver": "github",
   "autoupdate": {
     "architecture": {
       "64bit": {
