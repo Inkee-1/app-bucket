@@ -12,21 +12,6 @@
             "hash": "4020307641077b4962495fff8bf60b3c0118a9a2848a6fe2fdc49d7380bdffd2"
         }
     },
-    "installer": {
-        "script": [
-            "# handle runtime cache",
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name spc) scripts/AppsUtils.psm1)",
-            "Mount-ExternalRuntimeData -Source \"$persist_dir\\appdata\" -Target \"$env:USERPROFILE\\.yunx-desktop\"",
-            "Remove-Module -Name AppsUtils"
-        ]
-    },
-    "uninstaller": {
-        "script": [
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name spc) scripts/AppsUtils.psm1)",
-            "Dismount-ExternalRuntimeData -Target \"$env:USERPROFILE\\.yunx-desktop\"",
-            "Remove-Module -Name AppsUtils"
-        ]
-    },
     "bin": "YunX-Desktop.exe",
     "shortcuts": [
         [
