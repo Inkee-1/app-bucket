@@ -1,13 +1,13 @@
 {
-    "version": "0.2.29",
+    "version": "0.2.30",
     "description": "基于 Rust + GPUI 的本地优先桌面工作台，支持 Markdown、Typst、代码阅读与零 LSP 导航、JSON/JSONL、CSV/TSV、SVG 与 PDF。",
     "homepage": "https://github.com/kongweiguang/Gmark",
     "license": {
         "identifier": "GPL-3.0-or-later",
         "url": "https://github.com/kongweiguang/Gmark/blob/main/LICENSE"
     },
-    "url": "https://github.com/kongweiguang/Gmark/releases/download/v0.2.29/gmark-v0.2.29-windows-x86_64-setup.exe",
-    "hash": "c182d9cf44388451f0c75b2c1e1e5a37a9dc6f29e2362996f2a1ac65bacd4c4a",
+    "url": "https://github.com/kongweiguang/Gmark/releases/download/v0.2.30/gmark-v0.2.30-windows-x86_64-setup.exe",
+    "hash": "a7ab24e53f74ec636ddefe4bc6569c8fe15aa4038e3a417242c000c00d1512f2",
     "innosetup": true,
     "bin": "GMark.exe",
     "checkver": "github",
