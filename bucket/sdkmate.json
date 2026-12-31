@@ -8,18 +8,18 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/borenchan/sdkmate/releases/download/v0.6.8/sdkm-windows-x86_64.zip",
-            "hash": "705e58620e5aa76570b57511b107762b642fc103bdaeebdeafe80b6adaf7185e"
+            "url": "https://github.com/borenchan/sdkmate/releases/download/v0.6.8/sdkm-desktop-windows-x86_64.zip",
+            "hash": "06f63a1a89491247f18ee3f95bc0087a2def5c1f01fcdf01d60b22226aaabbaa"
         }
     },
-    "bin": ".sdkm/sdkm.exe",
+    "bin": [".sdkm/sdkm.exe",".sdkm/sdkm-gui.exe"],
     "checkver": {
         "github": "https://github.com/borenchan/sdkmate"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/borenchan/sdkmate/releases/download/v$version/sdkm-windows-x86_64.zip"
+                "url": "https://github.com/borenchan/sdkmate/releases/download/v$version/sdkm-desktop-windows-x86_64.zip"
             }
         }
     }
