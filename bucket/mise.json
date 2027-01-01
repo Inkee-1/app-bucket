@@ -28,6 +28,10 @@
         ]
     },
     "bin": "bin/mise.exe",
+    "env_set": {
+        "PIXI_HOME": "$persist_dir\\mise"
+    },
+    "persist": "mise",
     "checkver": {
         "github": "https://github.com/jdx/mise"
     },
