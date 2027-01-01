@@ -29,7 +29,7 @@
     },
     "bin": "bin/mise.exe",
     "env_set": {
-        "PIXI_HOME": "$persist_dir\\mise"
+        "MISE_DATA_DIR": "$persist_dir\\mise"
     },
     "persist": "mise",
     "checkver": {
