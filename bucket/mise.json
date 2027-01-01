@@ -28,6 +28,7 @@
         ]
     },
     "bin": "bin/mise.exe",
+    "env_add_path": "mise\\bin",
     "env_set": {
         "MISE_DATA_DIR": "$persist_dir\\mise"
     },
