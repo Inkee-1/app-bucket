@@ -22,6 +22,11 @@
         }
     },
     "extract_dir": "mise",
+    "installer": {
+        "script": [
+            "[Environment]::SetEnvironmentVariable('MISE_DATA_DIR', \"$persist_dir\\mise\", 'Process')"
+        ]
+    },
     "bin": "bin/mise.exe",
     "checkver": {
         "github": "https://github.com/jdx/mise"
