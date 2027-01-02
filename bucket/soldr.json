@@ -1,16 +1,16 @@
 {
-    "version": "0.9.70",
+    "version": "0.9.71",
     "description": "Soldr makes Rust Tools appear instantly, caching makes build finish instantly. Powered by crgx and zccache",
     "homepage": "https://github.com/forge-ci/soldr",
     "license": "AGPL-3.0|BSD 3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/forge-ci/soldr/releases/download/v0.9.70/soldr-v0.9.70-x86_64-pc-windows-msvc.tar.zst",
-            "hash": "9218424e19e22e40a91ac14bb3fe6b1d66b7cc30508470e5792eb460889539ac"
+            "url": "https://github.com/forge-ci/soldr/releases/download/v0.9.71/soldr-v0.9.71-x86_64-pc-windows-msvc.tar.zst",
+            "hash": "674d6c0e9535f78d9cfd280ddeb75411021bc7c026842e0529ea01f1fafe9dce"
         },
         "arm64": {
-            "url": "https://github.com/forge-ci/soldr/releases/download/v0.9.70/soldr-v0.9.70-aarch64-pc-windows-msvc.tar.zst",
-            "hash": "a6e90ab218c6f71cb956009a065f16a481ebb809dc0cf8aa1dd53456b0f700e4"
+            "url": "https://github.com/forge-ci/soldr/releases/download/v0.9.71/soldr-v0.9.71-aarch64-pc-windows-msvc.tar.zst",
+            "hash": "7547b9fb846ff9cef439832d60ab2b911123b3f4704478790c16ae295d590c35"
         }
     },
     "bin": [
